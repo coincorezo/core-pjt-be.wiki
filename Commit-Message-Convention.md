@@ -1,1 +1,1 @@
-# Commit Message Convention
+[Udacity Git Commit Message Style Guide 참조](https://udacity.github.io/git-styleguide/)
