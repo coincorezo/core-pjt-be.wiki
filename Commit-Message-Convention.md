@@ -1,1 +1,1 @@
-# Commit Convention
+# Commit Message Convention
