@@ -1,7 +1,7 @@
 - dto 생성 규칙
-    - 조회(Create), 추가(Read), 삭제(Delete), 수정(Update)으로 분리
+    - 조회(Create), 추가(Read), 삭제(Delete), 수정(Update)으로 요청(Request)과 응답(Response) 값 분리
     
-    ex) 미정
+    ex) CreateBoardRequestDto
 
 - 서비스 메소드 생성 규칙
     - 조회: get…
