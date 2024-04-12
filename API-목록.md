@@ -59,3 +59,8 @@
         - PUT PATCH `/api/category-points`
 
 # 로그인
+
+---
+
+그 외
+- 파일업로드
