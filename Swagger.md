@@ -1,4 +1,4 @@
-추후에 API를 개발하면서 수정하게 될테니 간단하게 스웨거 설정을 알려드리겠습니다.
+추후에 API를 개발하면서 수정하게 될테니 간단하게 스웨거 설정 정리했습니다.
 
 # Group definition
 
@@ -78,4 +78,4 @@ public GroupedOpenApi bookApi() {
 
 ---
 
-일단 여기까지 입니다. 궁금한거 생기면 [문서](https://springdoc.org/) 참고하세요. 물어보셔도 저도 몰라요 ㅎ
+[공식문서](https://springdoc.org/)
