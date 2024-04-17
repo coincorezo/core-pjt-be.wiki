@@ -64,3 +64,17 @@ spring:
     hibernate:
       ddl-auto: update
 ```
+
+# log4j2 적용 방법
+
+spring.datasource.url 해당 부분에 **log4jdbc** 추가
+
+- 변경전
+```
+jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+```
+
+- 변경후
+```
+jdbc:log4jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+```
