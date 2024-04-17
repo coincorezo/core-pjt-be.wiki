@@ -1,6 +1,6 @@
 # dto 생성 규칙
 
-- 조회(Create), 추가(Read), 삭제(Delete), 수정(Update)으로 요청(Request)과 응답(Response) 값 분리
+- 추가(Create), 조회(Read), 삭제(Delete), 수정(Update)으로 요청(Request)과 응답(Response) 값 분리
     
 ex) CreateBoardRequestDto
 
