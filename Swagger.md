@@ -68,6 +68,7 @@ public GroupedOpenApi bookApi() {
 
 ![Schema](https://github.com/coincorezo/core-pjt-be/assets/89443479/96179cd3-31e6-4650-a9d6-7755c821caa9)
 
+`description` 옵션을 지정할 경우 아래 이미지와 같다.
 
 ![image](https://github.com/coincorezo/core-pjt-be/assets/89443479/7656e157-434c-4f9c-b135-f50edb16ade1)
 
