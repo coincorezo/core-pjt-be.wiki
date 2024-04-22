@@ -3,6 +3,11 @@ spring:
   profiles:
     default: local
 
+  servlet:
+    multipart:
+      max-request-size: 100MB
+      max-file-size: 100MB
+
   jpa:
     hibernate:
       ddl-auto: none
