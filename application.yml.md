@@ -21,6 +21,7 @@ mybatis:
   configuration:
     map-underscore-to-camel-case: true
 
+
 ---
 
 spring:
@@ -29,9 +30,10 @@ spring:
       on-profile: local
 
   datasource:
-    url: jdbc:mysql://localhost:3306/pjt?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    url: jdbc:log4jdbc:mysql://localhost:3306/pjt?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
     username: root
-    password:
+    password: 1234
+    driver-class-name: net.sf.log4jdbc.sql.jdbcapi.DriverSpy
 
   jpa:
     hibernate:
@@ -45,9 +47,10 @@ spring:
       on-profile: dev
 
   datasource:
-    url: jdbc:mysql://core.crugw6444lao.ap-northeast-2.rds.amazonaws.com:3306/core?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    url: jdbc:log4jdbc:mysql://core.crugw6444lao.ap-northeast-2.rds.amazonaws.com:3306/core?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
     username: core
     password: core1q2w3e4r
+    driver-class-name: net.sf.log4jdbc.sql.jdbcapi.DriverSpy
 
   jpa:
     hibernate:
@@ -61,25 +64,12 @@ spring:
       on-profile: test
 
   datasource:
-    url: jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
+    url: jdbc:log4jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
     username: root
-    password:
+    password: 1234
+    driver-class-name: net.sf.log4jdbc.sql.jdbcapi.DriverSpy
 
   jpa:
     hibernate:
       ddl-auto: update
-```
-
-# log4j2 적용 방법
-
-spring.datasource.url 해당 부분에 **log4jdbc** 추가
-
-- 변경전
-```
-jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
-```
-
-- 변경후
-```
-jdbc:log4jdbc:mysql://localhost:3306/pjt_test?serverTimezone=Asia/Seoul&characterEncoding=UTF-8
 ```
