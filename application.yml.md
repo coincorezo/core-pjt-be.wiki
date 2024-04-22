@@ -12,7 +12,7 @@ spring:
         format_sql: true
 
 mybatis:
-  mapper-locations: classpath:mapper/**.xml
+  mapper-locations: classpath:mapper/**/*.xml
   configuration:
     map-underscore-to-camel-case: true
 
