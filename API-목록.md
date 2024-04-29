@@ -1,7 +1,5 @@
 # 공통
 
-- 사용자 포인트 조회 api
-    - GET `/api/user-points`
 - 공통코드 조회 api
     - GET `/api/commmon-code`
 
@@ -42,6 +40,8 @@
     - GET `/api/emoticon`
 - 이모티콘 상세 조회 api
     - GET `/api/emoticon/{id}`
+- 이모티콘 좋아요 api
+    - PUT `/api/emoticon/{id}/like`
 
 # 관리자
 
@@ -59,6 +59,12 @@
         - GET `/api/category-points`
     - 카테고리 포인트 수정
         - PUT PATCH `/api/category-points`
+
+# 코인
+
+- 사용자 포인트 조회 api
+    - GET `/api/user-points`
+
 
 # 로그인
 
