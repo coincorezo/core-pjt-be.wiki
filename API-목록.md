@@ -63,7 +63,7 @@
 # 코인
 
 - 사용자 포인트 조회 api
-    - GET `/api/user-points`
+    - GET `/api/user/points`
 
 
 # 로그인
