@@ -36,6 +36,8 @@
 
 # 상점
 
+- 이모티콘 등록 api
+    - POST `/api/emoticon`
 - 이모티콘 목록 조회 api
     - GET `/api/emoticon`
 - 이모티콘 상세 조회 api
