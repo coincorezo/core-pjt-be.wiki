@@ -72,10 +72,6 @@ public GroupedOpenApi bookApi() {
 
 ![image](https://github.com/coincorezo/core-pjt-be/assets/89443479/7656e157-434c-4f9c-b135-f50edb16ade1)
 
-추가로 스웨거 환경설정 및 상세설정 변경이력이 필요하시다면 해당 링크 참고해주세요.
-- [환경설정](https://github.com/coincorezo/core-pjt-be/commit/d40399d95a774181a16183ae1da5f12b143a4c90)
-- [상세설정](https://github.com/coincorezo/core-pjt-be/commit/2302f89721b28c7bc22a309807d0fc8289eeedf0)
-
 ---
 
 [공식문서](https://springdoc.org/)
