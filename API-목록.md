@@ -27,6 +27,8 @@
 
 - 댓글 목록 조회 api
 
+- 댓글 등록 api
+    - POST `/api/board/reply`
 - 댓글 수정 api
     - PUT PATCH `/api/board/reply`
 - 댓글 삭제 api
