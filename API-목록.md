@@ -26,11 +26,11 @@
 # 댓글
 
 - 댓글 목록 조회 api
-    - GET `/api/reply/board/{boardId}`
+
 - 댓글 수정 api
-    - PUT PATCH `/api/reply/{replyId}/board/{boardId}`
+    - PUT PATCH `/api/board/reply`
 - 댓글 삭제 api
-    - DELETE `/api/reply/{replyId}/board/{boardId}`
+    - DELETE `/api/board/reply`
 
 # 상점
 
