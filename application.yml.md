@@ -21,6 +21,9 @@ mybatis:
   configuration:
     map-underscore-to-camel-case: true
 
+jwt:
+  expiration_time: 864000000 #1일
+  secret: ef2dd657579a94647d4e3e2db594b81993a6ea929549562b55fb78ca6cad6198
 
 ---
 
