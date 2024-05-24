@@ -1,10 +1,49 @@
 #  Class 공통 주석 <br>
-  File -> Settings -> Editor -> Live Template <br>
+<br>
+
+*  File -> Settings -> Editor -> Live Template <br>
   왼쪽 상단 + 를 클릭 후 Template Group 선택 <br> <br>
   ![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/b95a28c9-3716-4d6e-bfb1-5fc77aa94836)
 <br>
 <br>
 
-* Create New Group 창에 **custom template** 으로 입력
+* Create New Group 창에 **custom template** 으로 입력 후 OK
+
+* 생성한 템플릿(custom template) 을 선택한 뒤 상단의 + 를 클릭 후 1. Live Template 선택
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/e6260be4-db33-4143-a5bd-1924e64888b0) <br>
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/6fa28833-2818-4360-bea6-930add4ac241)
+
+
+<br>
+
+* 다음과 같이 정보를 입력한다 <br> <br>
+**Abbreviation**: aClass <br>
+**Description**: class custom template <br>
+**Template text**: <br>
+
+```
+/*
+ * <pre>
+ * 
+ * </pre>
+ * @author      : $user$
+ * @date        : $date$
+*/
+```
+
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/ffab53dd-4b0f-4d6d-a687-44021f518727)
+
+<br>
+
+* **Edit Varialbes** 클릭 (변수 처리 항목 설정) <br>
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/4de15007-08ae-4b65-978f-2dbd5243da31)
+
+<br>
+
+* 각 Name 변수에 다음과 같은 Expression을 선택한 후 Skip if defined 에 체크한다.
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/deb04239-e756-47a7-aef0-55eb08385fa3)
+
 
 
