@@ -47,6 +47,17 @@
 ![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/deb04239-e756-47a7-aef0-55eb08385fa3)
 
 
+* 하단의 **Define** 을 클릭 한다.
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/d462dd1d-ae3a-4c65-b690-0a6dc652eb78)
+
+* 다음과 같이 체크한다.
+
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/8a619029-1e3e-40b5-818c-1c472a9951d6)
+
+
+
 # Method 공통 주석
 <br> 
 
@@ -80,4 +91,18 @@ Method 공통 주석도 동일한 방법으로 실행 한다.
  * @throws      : 
 */
 ```
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/cd94b822-f6e2-4a03-9662-1a2e32c839d2)
+
+<br>
+
+* **Edit Varialbes** 클릭 (변수 처리 항목 설정) <br>
+* 각 변수들을 설정 해주고 Skip if defined 체크
+<br>
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/9d95aa44-8011-403b-94a3-2309a3030256)
+
+* **Define** 을 클릭 후 다음과 같이 체크
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/8a619029-1e3e-40b5-818c-1c472a9951d6)
+
 
