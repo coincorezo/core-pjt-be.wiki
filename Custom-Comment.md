@@ -9,6 +9,9 @@
 
 * Create New Group 창에 **custom template** 으로 입력 후 OK
 
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/a8b301b5-1f94-4670-96a7-c04ccf93fdaf)
+
+
 * 생성한 템플릿(custom template) 을 선택한 뒤 상단의 + 를 클릭 후 1. Live Template 선택
 
 ![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/e6260be4-db33-4143-a5bd-1924e64888b0) <br>
