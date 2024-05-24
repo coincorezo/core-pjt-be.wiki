@@ -17,6 +17,8 @@
 
 <br>
 
+
+
 * 다음과 같이 정보를 입력한다 <br> <br>
 **Abbreviation**: aClass <br>
 **Description**: class custom template <br>
@@ -32,7 +34,6 @@
 */
 ```
 
-
 ![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/ffab53dd-4b0f-4d6d-a687-44021f518727)
 
 <br>
@@ -46,4 +47,37 @@
 ![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/deb04239-e756-47a7-aef0-55eb08385fa3)
 
 
+# Method 공통 주석
+<br> 
+
+Method 공통 주석도 동일한 방법으로 실행 한다.
+* custom template 선택 후 상단의 + 버튼 클릭
+<br>
+
+![image](https://github.com/coincorezo/core-pjt-be/assets/106756457/6fa28833-2818-4360-bea6-930add4ac241)
+
+<br>
+
+* 다음과 같이 정보를 입력한다.
+
+<br>
+
+**Abbreviation** : aMethod
+<br>
+**Description** : method custom template
+<br>
+**Template text** : 
+```
+/* 
+ * <pre>
+ *
+ * </pre>
+ *
+ * @author      : $user$
+ * @date        : $date$
+ * @param       : $param$
+ * @return      : $return$
+ * @throws      : 
+*/
+```
 
